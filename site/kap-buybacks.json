@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1703734,
+    "disclosure_id": "4028328ca1fcb99501a22c19f9d24e25",
+    "publish_date": "30.11.2026 16:01:17",
+    "company_title": "TAPDİ OKSİJEN ÖZEL SAĞLIK VE EĞİTİM HİZMETLERİ SANAYİ TİCARET A.Ş.",
+    "tickers": "TNZTP",
+    "transaction_date": null,
+    "price": null,
+    "price_low": null,
+    "price_high": null,
+    "quantity": null,
+    "pct_this_transaction": null,
+    "total_held_after": null,
+    "ownership_pct_after": null,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1703734",
+    "needs_review": false,
+    "notice_type": "Pay Geri Alım Programının Başlatılması Hk.",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1703501,
     "disclosure_id": "4028328da1fcbb9e01a22b18e0e63665",
     "publish_date": "30.11.2026 09:17:26",
