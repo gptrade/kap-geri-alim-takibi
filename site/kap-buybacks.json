@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1704888,
+    "disclosure_id": "4028328ca1fcb99301a232a78462285c",
+    "publish_date": "01.12.2026 20:31:36",
+    "company_title": "TÜRKİYE GARANTİ BANKASI A.Ş.",
+    "tickers": "GARAN, TGB",
+    "transaction_date": "2026-12-01",
+    "price": 140.0,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 1196.0,
+    "pct_this_transaction": 3e-05,
+    "total_held_after": null,
+    "ownership_pct_after": null,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1704888",
+    "needs_review": false,
+    "notice_type": "Günlük Pay Geri Alım İşlemleri",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1704886,
     "disclosure_id": "4028328da1fcbb9e01a23286ca011380",
     "publish_date": "01.12.2026 19:56:17",
