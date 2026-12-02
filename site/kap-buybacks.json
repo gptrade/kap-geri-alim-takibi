@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1705725,
+    "disclosure_id": "4028328da1fcbb9e01a237a6bff261fd",
+    "publish_date": "02.12.2026 21:57:38",
+    "company_title": "EKOS TEKNOLOJİ VE ELEKTRİK A.Ş.",
+    "tickers": "EKOS",
+    "transaction_date": "2026-12-02",
+    "price": 2.322,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 480000.0,
+    "pct_this_transaction": 0.04286,
+    "total_held_after": null,
+    "ownership_pct_after": 0.13339,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1705725",
+    "needs_review": false,
+    "notice_type": "Payların Geri Alınmasına İlişkin Bildirim",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1705720,
     "disclosure_id": "4028328da1fcbb9e01a2375babb849eb",
     "publish_date": "02.12.2026 20:31:33",
