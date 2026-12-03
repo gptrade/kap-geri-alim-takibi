@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1706441,
+    "disclosure_id": "4028328ca1fcb99401a23da59aa50578",
+    "publish_date": "03.12.2026 23:44:47",
+    "company_title": "ULUSOY UN SANAYİ VE TİCARET A.Ş.",
+    "tickers": "ULUUN",
+    "transaction_date": "2026-12-03",
+    "price": 5.3,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 25000.0,
+    "pct_this_transaction": 0.00333,
+    "total_held_after": null,
+    "ownership_pct_after": null,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1706441",
+    "needs_review": false,
+    "notice_type": "03.12.2026 Tarihli Pay Geri Alım İşlemleri Hk.",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1706435,
     "disclosure_id": "4028328da1fcbb9e01a23d460f726682",
     "publish_date": "03.12.2026 21:59:29",
