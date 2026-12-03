@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1705734,
+    "disclosure_id": "4028328da1fcbb9e01a23710f41e31c6",
+    "publish_date": "03.12.2026 07:56:51",
+    "company_title": "BETA ENERJİ VE TEKNOLOJİ A.Ş.",
+    "tickers": "BETAE",
+    "transaction_date": "2026-12-02",
+    "price": 42.181,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 30000.0,
+    "pct_this_transaction": 0.00741,
+    "total_held_after": null,
+    "ownership_pct_after": 0.24114,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1705734",
+    "needs_review": false,
+    "notice_type": "02.12.2026 Tarihli Pay Geri Alım İşlemleri",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1705729,
     "disclosure_id": "4028328da1fcbb9e01a2385ce166657c",
     "publish_date": "02.12.2026 23:06:25",
