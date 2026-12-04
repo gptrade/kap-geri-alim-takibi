@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1706448,
+    "disclosure_id": "4028328ca1fcb99501a23f904da2777b",
+    "publish_date": "04.12.2026 08:40:20",
+    "company_title": "KIRAÇ GALVANİZ TELEKOMİNİKASYON METAL MAKİNE İNŞAAT ELEKTRİK SANAYİ VE TİCARET A.Ş.",
+    "tickers": "TCKRC",
+    "transaction_date": "2026-12-03",
+    "price": 113.65,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 20000.0,
+    "pct_this_transaction": 0.01176,
+    "total_held_after": null,
+    "ownership_pct_after": 0.4849,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1706448",
+    "needs_review": false,
+    "notice_type": "Payların Geri Alınmasına İlişkin Bildirim",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1706445,
     "disclosure_id": "4028328ca1fcb99401a23f6997c3061f",
     "publish_date": "04.12.2026 07:58:49",
