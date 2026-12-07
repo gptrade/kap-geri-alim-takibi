@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1707280,
+    "disclosure_id": "4028328da1fcbb9e01a24fb49e1234c9",
+    "publish_date": "07.12.2026 11:54:04",
+    "company_title": "MEYSU GIDA SANAYİ VE TİCARET A.Ş.",
+    "tickers": "MEYSU",
+    "transaction_date": "2026-12-04",
+    "price": 6.73,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 26382.0,
+    "pct_this_transaction": 0.00303,
+    "total_held_after": 5333331.0,
+    "ownership_pct_after": 0.61,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1707280",
+    "needs_review": false,
+    "notice_type": "04.12.2026 Tarihli Pay Alım İşlemleri hk (Düzeltme)",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1707113,
     "disclosure_id": "4028328ca1fcb99501a24f5165a72095",
     "publish_date": "07.12.2026 10:05:34",
