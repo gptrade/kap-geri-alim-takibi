@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1708979,
+    "disclosure_id": "4028328ca1fcb99501a2571c616d79fa",
+    "publish_date": "08.12.2026 22:25:33",
+    "company_title": "DAGİ GİYİM SANAYİ VE TİCARET A.Ş.",
+    "tickers": "DAGI",
+    "transaction_date": "2026-12-08",
+    "price": 4.725,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 50000.0,
+    "pct_this_transaction": 0.0125,
+    "total_held_after": null,
+    "ownership_pct_after": 14.31,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1708979",
+    "needs_review": false,
+    "notice_type": "08 Aralık 2026 Tarihli Pay Geri Alım İşlemleri",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1708974,
     "disclosure_id": "4028328da1fcbb9e01a256dcb4047e5a",
     "publish_date": "08.12.2026 21:15:55",
