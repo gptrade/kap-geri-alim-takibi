@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1709016,
+    "disclosure_id": "4028328da1fcbb9e01a25962f19000be",
+    "publish_date": "09.12.2026 09:15:23",
+    "company_title": "ARD GRUP BİLİŞİM TEKNOLOJİLERİ A.Ş.",
+    "tickers": "ARDYZ",
+    "transaction_date": "2026-12-08",
+    "price": 39.45,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 2000.0,
+    "pct_this_transaction": 0.00062,
+    "total_held_after": null,
+    "ownership_pct_after": null,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1709016",
+    "needs_review": false,
+    "notice_type": "08.12.2026 Tarihli Hisse Geri Alım İşlemleri",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1709002,
     "disclosure_id": "4028328ca1fcb99301a256df903d74b9",
     "publish_date": "09.12.2026 08:54:19",
