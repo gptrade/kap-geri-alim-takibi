@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1709595,
+    "disclosure_id": "4028328ca1fcb99501a25c1674f71c58",
+    "publish_date": "09.12.2026 21:41:05",
+    "company_title": "AĞAOĞLU AVRASYA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+    "tickers": "AAGYO",
+    "transaction_date": "2026-12-09",
+    "price": 6.74,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 35000.0,
+    "pct_this_transaction": 0.00499,
+    "total_held_after": null,
+    "ownership_pct_after": 1.83,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1709595",
+    "needs_review": false,
+    "notice_type": "Payların Geri Alınmasına İlişkin Bildirim",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1709592,
     "disclosure_id": "4028328da1fcbb9e01a25bf69f8d3da3",
     "publish_date": "09.12.2026 21:01:04",
