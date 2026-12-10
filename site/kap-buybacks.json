@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1710198,
+    "disclosure_id": "4028328ca1fcb99401a2615aff1b5ef4",
+    "publish_date": "10.12.2026 22:11:21",
+    "company_title": "AYES ÇELİK HASIR VE ÇİT SANAYİ A.Ş.",
+    "tickers": "AYES",
+    "transaction_date": "2026-12-10",
+    "price": 6.42,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 18912.0,
+    "pct_this_transaction": 0.00378,
+    "total_held_after": null,
+    "ownership_pct_after": 2.69226,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1710198",
+    "needs_review": false,
+    "notice_type": "10.12.2026 Tarihli Pay Geri Alım İşlemleri",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1710197,
     "disclosure_id": "4028328ca1fcb99301a2613deb9d3723",
     "publish_date": "10.12.2026 21:41:08",
