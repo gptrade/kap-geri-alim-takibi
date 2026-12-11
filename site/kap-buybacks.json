@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1710201,
+    "disclosure_id": "4028328ca1fcb99401a263721a976066",
+    "publish_date": "11.12.2026 07:53:16",
+    "company_title": "SUN TEKSTİL SANAYİ VE TİCARET A.Ş.",
+    "tickers": "SUNTK",
+    "transaction_date": "2026-12-10",
+    "price": 11.34,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 10000.0,
+    "pct_this_transaction": 0.00211,
+    "total_held_after": null,
+    "ownership_pct_after": 0.13,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1710201",
+    "needs_review": false,
+    "notice_type": "10.12.2026 Tarihli Pay Geri Alım İşlemleri",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1710198,
     "disclosure_id": "4028328ca1fcb99401a2615aff1b5ef4",
     "publish_date": "10.12.2026 22:11:21",
