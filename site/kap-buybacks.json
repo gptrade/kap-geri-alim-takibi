@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1710216,
+    "disclosure_id": "4028328ca1fcb99301a263b269fb3a52",
+    "publish_date": "11.12.2026 09:05:17",
+    "company_title": "BLUME METAL KİMYA A.Ş.",
+    "tickers": "BLUME",
+    "transaction_date": "2026-12-10",
+    "price": 31.34,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 5006.0,
+    "pct_this_transaction": 0.00287,
+    "total_held_after": 3642215.0,
+    "ownership_pct_after": 2.08,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1710216",
+    "needs_review": false,
+    "notice_type": "Payların Geri Alınmasına İlişkin Bildirim",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1710204,
     "disclosure_id": "4028328ca1fcb99501a2639dd6db4ac9",
     "publish_date": "11.12.2026 08:41:32",
