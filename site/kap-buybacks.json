@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1710635,
+    "disclosure_id": "4028328ca1fcb99501a26573479c5f0b",
+    "publish_date": "11.12.2026 17:50:10",
+    "company_title": "HUN YENİLENEBİLİR ENERJİ ÜRETİM A.Ş.",
+    "tickers": "HUNER",
+    "transaction_date": "2026-12-11",
+    "price": 3.84,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 1030000.0,
+    "pct_this_transaction": 0.103,
+    "total_held_after": 2030000.0,
+    "ownership_pct_after": 0.203,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1710635",
+    "needs_review": false,
+    "notice_type": "Payların Geri Alınmasına İlişkin Bildirim",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1710552,
     "disclosure_id": "4028328ca1fcb99301a265404d4248ae",
     "publish_date": "11.12.2026 16:30:26",
