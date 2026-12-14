@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1711370,
+    "disclosure_id": "4028328da1fcbb9e01a275a63b1c1e4b",
+    "publish_date": "14.12.2026 20:43:20",
+    "company_title": "EKİM TURİZM TİCARET VE SANAYİ A.Ş.",
+    "tickers": "EKIM",
+    "transaction_date": "2026-12-14",
+    "price": 13.878,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 74500.0,
+    "pct_this_transaction": 0.00895,
+    "total_held_after": null,
+    "ownership_pct_after": 4.03,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1711370",
+    "needs_review": false,
+    "notice_type": "14 Aralık 2026 tarihli pay geri alım işlemleri",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1711363,
     "disclosure_id": "4028328ca1fcb99301a2757b242a72f1",
     "publish_date": "14.12.2026 19:59:01",
