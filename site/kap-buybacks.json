@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1712038,
+    "disclosure_id": "4028328ca1fcb99501a27b223ca04bb3",
+    "publish_date": "15.12.2026 23:07:36",
+    "company_title": "GLOBAL YATIRIM HOLDİNG A.Ş.",
+    "tickers": "GLYHO",
+    "transaction_date": "2026-12-15",
+    "price": 14.0,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 150000.0,
+    "pct_this_transaction": 0.00769,
+    "total_held_after": 45784086.0,
+    "ownership_pct_after": 2.3479,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1712038",
+    "needs_review": false,
+    "notice_type": "15.12.2026 Tarihli Pay Geri Alım İşlemleri",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1712037,
     "disclosure_id": "4028328ca1fcb99301a27b392e7313a3",
     "publish_date": "15.12.2026 22:42:13",
