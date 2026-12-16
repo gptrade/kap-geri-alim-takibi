@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1712836,
+    "disclosure_id": "4028328da1fcbb9e01a280919c4900e8",
+    "publish_date": "16.12.2026 23:36:29",
+    "company_title": "METGÜN ENERJİ YATIRIMLARI A.Ş.",
+    "tickers": "METEN",
+    "transaction_date": "2026-12-16",
+    "price": 19.64,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 205975.0,
+    "pct_this_transaction": 0.03244,
+    "total_held_after": null,
+    "ownership_pct_after": null,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1712836",
+    "needs_review": false,
+    "notice_type": "Payların Geri Alınmasına İlişkin Bildirim",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1712834,
     "disclosure_id": "4028328ca1fcb99301a2806e1a574345",
     "publish_date": "16.12.2026 22:58:04",
