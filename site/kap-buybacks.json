@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1712040,
+    "disclosure_id": "4028328ca1fcb99401a27bcd68bb5040",
+    "publish_date": "16.12.2026 06:23:03",
+    "company_title": "ATP YAZILIM VE TEKNOLOJİ A.Ş.",
+    "tickers": "ATATP",
+    "transaction_date": "2026-12-15",
+    "price": 178.3,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 20000.0,
+    "pct_this_transaction": 0.02133,
+    "total_held_after": null,
+    "ownership_pct_after": 0.6817,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1712040",
+    "needs_review": false,
+    "notice_type": "Pay Geri Alım İşlemleri",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1712038,
     "disclosure_id": "4028328ca1fcb99501a27b223ca04bb3",
     "publish_date": "15.12.2026 23:07:36",
