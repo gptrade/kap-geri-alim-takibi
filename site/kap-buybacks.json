@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1712044,
+    "disclosure_id": "4028328da1fcbb9e01a27d63227d4df4",
+    "publish_date": "16.12.2026 08:51:38",
+    "company_title": "GÜBRE FABRİKALARI T.A.Ş.",
+    "tickers": "GUBRF",
+    "transaction_date": "2026-12-15",
+    "price": 265.25,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 2076.0,
+    "pct_this_transaction": 0.00062,
+    "total_held_after": null,
+    "ownership_pct_after": 1.6401,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1712044",
+    "needs_review": false,
+    "notice_type": "Payların Geri Alınmasına İlişkin Bildirim",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1712040,
     "disclosure_id": "4028328ca1fcb99401a27bcd68bb5040",
     "publish_date": "16.12.2026 06:23:03",
