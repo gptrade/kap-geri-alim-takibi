@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1712870,
+    "disclosure_id": "4028328ca1fcb99501a27ffa0f2773aa",
+    "publish_date": "17.12.2026 09:34:22",
+    "company_title": "ÖZYAŞAR TEL VE GALVANİZLEME SANAYİ A.Ş.",
+    "tickers": "OZYSR",
+    "transaction_date": "2026-12-16",
+    "price": 15.046,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 200000.0,
+    "pct_this_transaction": 0.04727,
+    "total_held_after": null,
+    "ownership_pct_after": 0.7662,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1712870",
+    "needs_review": false,
+    "notice_type": "16 Aralık 2026 Tarihli Geri Alım İşlemi",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1712841,
     "disclosure_id": "4028328da1fcbb9e01a2827da8c96d23",
     "publish_date": "17.12.2026 08:40:28",
