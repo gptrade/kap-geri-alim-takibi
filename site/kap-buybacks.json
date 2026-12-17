@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1713201,
+    "disclosure_id": "4028328da1fcbb9e01a2843a4d5802a2",
+    "publish_date": "17.12.2026 16:55:09",
+    "company_title": "BİLİCİ YATIRIM SANAYİ VE TİCARET A.Ş.",
+    "tickers": "BLCYT",
+    "transaction_date": "2026-12-17",
+    "price": 1.28,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 367000.0,
+    "pct_this_transaction": 0.0367,
+    "total_held_after": 15552357.0,
+    "ownership_pct_after": 1.5552,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1713201",
+    "needs_review": false,
+    "notice_type": "17.12.2026 Tarihli Pay Geri Alım İşlemleri",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1712870,
     "disclosure_id": "4028328ca1fcb99501a27ffa0f2773aa",
     "publish_date": "17.12.2026 09:34:22",
