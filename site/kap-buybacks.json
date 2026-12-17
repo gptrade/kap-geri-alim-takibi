@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1713412,
+    "disclosure_id": "4028328ca1fcb99501a2851926d41ea5",
+    "publish_date": "17.12.2026 20:43:36",
+    "company_title": "ÖZDERİCİ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+    "tickers": "OZGYO",
+    "transaction_date": "2026-12-17",
+    "price": 1.37,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 500000.0,
+    "pct_this_transaction": 0.05,
+    "total_held_after": null,
+    "ownership_pct_after": 1.53,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1713412",
+    "needs_review": false,
+    "notice_type": "17.12.2026 Tarihli Pay Geri Alım İşlemleri",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1713407,
     "disclosure_id": "4028328da1fcbb9e01a284dc8e9d0ec3",
     "publish_date": "17.12.2026 19:36:53",
