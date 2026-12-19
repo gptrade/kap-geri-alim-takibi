@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1713972,
+    "disclosure_id": "4028328da1fcbb9e01a28fbb89343ba1",
+    "publish_date": "19.12.2026 22:17:11",
+    "company_title": "YAYLA AGRO GIDA SANAYİ VE TİCARET A.Ş.",
+    "tickers": "YYLGD",
+    "transaction_date": "2026-12-18",
+    "price": 5.64,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 30000.0,
+    "pct_this_transaction": 0.00276,
+    "total_held_after": null,
+    "ownership_pct_after": null,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1713972",
+    "needs_review": false,
+    "notice_type": "Pay Geri Alım İşlemleri",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1713969,
     "disclosure_id": "4028328da1fcbb9e01a28ae12ecd3a16",
     "publish_date": "18.12.2026 23:40:36",
