@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1713980,
+    "disclosure_id": "4028328ca29006ab01a29712ec930571",
+    "publish_date": "21.12.2026 08:34:15",
+    "company_title": "DATAGATE BİLGİSAYAR MALZEMELERİ TİCARET A.Ş.",
+    "tickers": "DGATE",
+    "transaction_date": "2026-12-18",
+    "price": 32.43,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 5000.0,
+    "pct_this_transaction": 0.01667,
+    "total_held_after": null,
+    "ownership_pct_after": 0.87,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1713980",
+    "needs_review": false,
+    "notice_type": "Geri Alım Kararı Kapsamında Pay Alımı.",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1713972,
     "disclosure_id": "4028328da1fcbb9e01a28fbb89343ba1",
     "publish_date": "19.12.2026 22:17:11",
