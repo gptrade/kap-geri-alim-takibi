@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1714945,
+    "disclosure_id": "4028328da290077701a29d5a87b838d8",
+    "publish_date": "22.12.2026 13:45:23",
+    "company_title": "DOF ROBOTİK SANAYİ A.Ş.",
+    "tickers": "DOFRB",
+    "transaction_date": "2026-12-22",
+    "price": 49.5,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 20000.0,
+    "pct_this_transaction": 0.0129,
+    "total_held_after": null,
+    "ownership_pct_after": 0.37326,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1714945",
+    "needs_review": false,
+    "notice_type": "22.12.2026 Tarihli Pay Geri Alım İşlemleri",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1714621,
     "disclosure_id": "4028328ca29006ab01a29c32953f2c03",
     "publish_date": "22.12.2026 08:26:13",
