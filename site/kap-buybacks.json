@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1716907,
+    "disclosure_id": "4028328da290077701a2a8bef1c32d99",
+    "publish_date": "24.12.2026 19:05:04",
+    "company_title": "AVRASYA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+    "tickers": "AVGYO",
+    "transaction_date": "2026-12-23",
+    "price": 11.93,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 100.0,
+    "pct_this_transaction": 9e-05,
+    "total_held_after": 4019613.0,
+    "ownership_pct_after": 3.6018,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1716907",
+    "needs_review": false,
+    "notice_type": "23.12.2026 Tarihinde Gerçekleştirilen Pay Geri Alım İşlemleri",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1716906,
     "disclosure_id": "4028328ca29006ab01a2a8c5c8ac34f6",
     "publish_date": "24.12.2026 18:59:21",
