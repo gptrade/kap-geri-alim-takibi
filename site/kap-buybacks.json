@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1716839,
+    "disclosure_id": "4028328ca29006ab01a2a88f951e2f71",
+    "publish_date": "24.12.2026 18:01:23",
+    "company_title": "OYLUM SINAİ YATIRIMLAR A.Ş.",
+    "tickers": "OYLUM",
+    "transaction_date": "2026-12-24",
+    "price": 5.7,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 5172.0,
+    "pct_this_transaction": 0.00608,
+    "total_held_after": null,
+    "ownership_pct_after": 7.5449,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1716839",
+    "needs_review": false,
+    "notice_type": "Payların Geri Alınmasına İlişkin Bildirim",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1716279,
     "disclosure_id": "4028328ca29006ab01a2a6b3e90005f9",
     "publish_date": "24.12.2026 09:20:44",
