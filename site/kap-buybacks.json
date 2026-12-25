@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1716940,
+    "disclosure_id": "4028328ca29006ab01a2aa4019032d0c",
+    "publish_date": "25.12.2026 01:53:21",
+    "company_title": "ENDA ENERJİ HOLDİNG A.Ş.",
+    "tickers": "ENDAE",
+    "transaction_date": "2026-12-24",
+    "price": 5.76,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 3000.0,
+    "pct_this_transaction": 0.00069,
+    "total_held_after": null,
+    "ownership_pct_after": 1.9122,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1716940",
+    "needs_review": false,
+    "notice_type": "Pay Geri Alım İşlemleri",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1716937,
     "disclosure_id": "4028328da290077701a2a9bd153732e3",
     "publish_date": "24.12.2026 23:29:54",
