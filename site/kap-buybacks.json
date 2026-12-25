@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1716957,
+    "disclosure_id": "4028328da290077701a2abd4e0d33525",
+    "publish_date": "25.12.2026 09:25:10",
+    "company_title": "KOCAER ÇELİK SANAYİ VE TİCARET A.Ş.",
+    "tickers": "KCAER",
+    "transaction_date": null,
+    "price": null,
+    "price_low": null,
+    "price_high": null,
+    "quantity": null,
+    "pct_this_transaction": null,
+    "total_held_after": null,
+    "ownership_pct_after": null,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1716957",
+    "needs_review": false,
+    "notice_type": "Pay Geri Alım Programı Başlatılması",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1716940,
     "disclosure_id": "4028328ca29006ab01a2aa4019032d0c",
     "publish_date": "25.12.2026 01:53:21",
