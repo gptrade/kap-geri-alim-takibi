@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1717512,
+    "disclosure_id": "4028328da290077701a2ae2b8ad04fcd",
+    "publish_date": "25.12.2026 22:26:07",
+    "company_title": "KALYON GÜNEŞ TEKNOLOJİLERİ ÜRETİM A.Ş.",
+    "tickers": "KLYPV",
+    "transaction_date": "2026-12-25",
+    "price": 46.16,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 44930.0,
+    "pct_this_transaction": 0.00977,
+    "total_held_after": null,
+    "ownership_pct_after": 1.384,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1717512",
+    "needs_review": false,
+    "notice_type": "Pay Geri Alım İşlemleri",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1717510,
     "disclosure_id": "4028328ca29006ab01a2ae7b88a6605a",
     "publish_date": "25.12.2026 21:35:04",
