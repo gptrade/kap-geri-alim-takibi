@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1718284,
+    "disclosure_id": "4028328ca29006ab01a2bdfd7c4607ed",
+    "publish_date": "28.12.2026 21:59:31",
+    "company_title": "MERKO GIDA SANAYİ VE TİCARET A.Ş.",
+    "tickers": "MERKO",
+    "transaction_date": "2026-12-28",
+    "price": 0.95,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 50000.0,
+    "pct_this_transaction": 0.00588,
+    "total_held_after": null,
+    "ownership_pct_after": 1.14,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1718284",
+    "needs_review": false,
+    "notice_type": "Pay Geri Alım Hk.",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1718282,
     "disclosure_id": "4028328da290077701a2bdc465a40014",
     "publish_date": "28.12.2026 20:53:05",
