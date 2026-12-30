@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1719737,
+    "disclosure_id": "4028328ca29006ab01a2c7a42d4072d8",
+    "publish_date": "30.12.2026 19:07:17",
+    "company_title": "QUİCK SİGORTA A.Ş.",
+    "tickers": "QUICK",
+    "transaction_date": "2026-12-30",
+    "price": 58.15,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 318604.0,
+    "pct_this_transaction": 0.06615,
+    "total_held_after": null,
+    "ownership_pct_after": null,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1719737",
+    "needs_review": false,
+    "notice_type": "Pay Geri Alım Bildirimi",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1719728,
     "disclosure_id": "4028328da290077701a2c7a1c3645dfe",
     "publish_date": "30.12.2026 18:51:38",
