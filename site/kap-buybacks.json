@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1719808,
+    "disclosure_id": "4028328ca29006ab01a2ca6a3a517a2c",
+    "publish_date": "31.12.2026 07:45:22",
+    "company_title": "KOCAER ÇELİK SANAYİ VE TİCARET A.Ş.",
+    "tickers": "KCAER",
+    "transaction_date": "2026-12-30",
+    "price": 10.381,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 1000000.0,
+    "pct_this_transaction": 0.05222,
+    "total_held_after": 2600000.0,
+    "ownership_pct_after": null,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1719808",
+    "needs_review": false,
+    "notice_type": "Pay Geri Alım Bildirimi",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1719805,
     "disclosure_id": "4028328ca29006ab01a2c8ae4c067df5",
     "publish_date": "30.12.2026 23:40:37",
