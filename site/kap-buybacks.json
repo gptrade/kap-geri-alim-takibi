@@ -1,5 +1,24 @@
 [
   {
+    "disclosure_index": 1720511,
+    "disclosure_id": "4028328da290077701a2cc7cb42b0ab1",
+    "publish_date": "31.12.2026 20:11:17",
+    "company_title": "TUKAŞ GIDA SANAYİ VE TİCARET A.Ş.",
+    "tickers": "TUKAS",
+    "transaction_date": "2026-12-31",
+    "price": 1.903,
+    "price_low": null,
+    "price_high": null,
+    "quantity": 3500000.0,
+    "pct_this_transaction": 0.07778,
+    "total_held_after": 350500000.0,
+    "ownership_pct_after": null,
+    "source_url": "https://www.kap.org.tr/tr/Bildirim/1720511",
+    "needs_review": false,
+    "notice_type": "Payların Geri Alınmasına İlişkin Bildirim",
+    "raw_fields": {}
+  },
+  {
     "disclosure_index": 1720506,
     "disclosure_id": "4028328ca29006ab01a2ccee45eb2ef6",
     "publish_date": "31.12.2026 19:40:11",
